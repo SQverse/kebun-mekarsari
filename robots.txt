@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sqverse.github.io/kebun-mekarsari/sitemap.xml
